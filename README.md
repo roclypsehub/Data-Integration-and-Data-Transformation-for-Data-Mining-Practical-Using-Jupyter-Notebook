@@ -1,0 +1,2 @@
+# Data-Integration-and-Data-Transformation-for-Data-Mining-Practical-Using-Jupyter-Notebook
+**Data-Integration-and-Data-Transformation-for-Data-Mining-Practical-Using-Jupyter Notebook** demonstrates data integration (merge, concat) and transformation techniques using **pandas** and **NumPy**, including smoothing, aggregation, discretization, attribute construction, generalization, and normalization for data mining practice.
